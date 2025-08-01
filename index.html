@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>converter tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head">
+    <header>
+        <h1>Converter Tool</h1>
+    </header>
+    <nav>
+        <a href="#temp">temperature</a>
+        <a href="#weight">weight</a>
+        <a href="#distance">distance</a>
+    </nav>
+    </div>
+<div class="main">
+    <section class="section1 " id="temp">
+        <div class="green"></div>
+        <fieldset>
+            <legend>Temperature</legend>
+            <label for="celcius">celcius</label>
+            <br>
+            <input type="number" id="celcius" placeholder="100">
+            <br>
+            <button id="temperature" class="button green1" onclick="temperature()">convert</button>
+            <br>
+            <label for="celcius">Fahrenheit:</label>
+            <br>
+            <input type="number" id="fahrenheit" placeholder="212">
+        </fieldset>
+    </section>
+
+    <section class="section2 section1 " id="weight">
+        <div class="red green"></div>
+        <fieldset>
+            <legend>Weight</legend>
+            <label for="celcius">KG:</label>
+            <br>
+            <input type="number" id="kg" placeholder="">
+            <br>
+            <button onclick="weight()" class="button red">convert</button>
+            <br>
+            <label for="pound">pound:</label>
+            <br>
+            <input type="number" id="pound" placeholder="">
+        </fieldset>
+    </section>
+
+    <section class="section3 section1 " id="distance">
+        <div class="blue green"></div>
+        <fieldset>
+            <legend>Distance</legend>
+            <label for="celcius">KM:</label>
+            <br>
+            <input type="number" id="km" placeholder="100">
+            <br>
+            <button onclick="distance()" class="button">convert</button>
+            <br>
+            <label for="celcius">Miles:</label>
+            <br>
+            <input type="number" id="miles" placeholder="62.137">
+        </fieldset>
+    </section>
+
+    </div>
+    <footer>
+        <div class="footer">
+            ****2025.All rights are reserved****
+        </div>
+    </footer>
+</body>
+<script>
+    function temperature(){
+    let c=document.getElementById("celcius").value;
+    let f=(c* 9/5)+32;
+    document.getElementById("fahrenheit").value=f;
+}
+
+    function weight(){
+        let k=document.getElementById("kg").value;
+        let p=(k*2.2);
+        document.getElementById("pound").value=p;
+    }
+
+    function distance(){
+        let km=document.getElementById("km").value;
+        let m=km*0.62137;
+        document.getElementById("miles").value=m;
+    }
+</script>
+</html>
